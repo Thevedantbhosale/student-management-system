@@ -1,0 +1,121 @@
+     <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+
+    <header class="hero">
+        <div>
+            <p class="eyebrow">Secure Student Portal</p>
+            <h1>🎓 Student Management System</h1>
+        </div>
+        <div class="header-actions">
+            <button id="themeToggle" class="secondary-btn">🌙 Dark Mode</button>
+            <span id="userBadge" class="user-badge">Guest</span>
+            <button id="logoutBtn" class="secondary-btn" style="display:none;">Logout</button>
+        </div>
+    </header>
+
+    <div class="login-box">
+        <h2>Login</h2>
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+        <button id="loginBtn" class="primary-btn">Login</button>
+        <p id="loginMessage"></p>
+    </div>
+
+    <div id="appContent" style="display:none;">
+
+    <div class="dashboard">
+        <div class="stats-grid">
+            <div class="stat-card">
+                <span class="stat-label">Total Students</span>
+                <strong id="totalStudents">0</strong>
+            </div>
+            <div class="stat-card">
+                <span class="stat-label">Access Level</span>
+                <strong id="accessStatus">Admin</strong>
+            </div>
+        </div>
+
+        <div class="panel">
+            <div class="panel-header">
+                <h2>Student Directory</h2>
+                <div class="search-box">
+                    <input type="search" id="searchInput" placeholder="Search by name, course or email">
+                </div>
+            </div>
+
+            <div class="profile-card" id="profileCard">
+                <div>
+                    <p class="profile-label">Signed in as</p>
+                    <strong id="profileName">Guest</strong>
+                </div>
+                <div>
+                    <p class="profile-label">Role</p>
+                    <strong id="profileRole">Guest</strong>
+                </div>
+            </div>
+
+            <div class="form-container">
+
+                <div class="input-group">
+                    <input type="text" id="name" placeholder="Enter Student Name">
+                    <span class="error-message" id="nameError"></span>
+                </div>
+
+                <div class="input-group">
+                    <input type="number" id="age" placeholder="Enter Age">
+                    <span class="error-message" id="ageError"></span>
+                </div>
+
+                <div class="input-group">
+                    <input type="text" id="course" placeholder="Enter Course">
+                    <span class="error-message" id="courseError"></span>
+                </div>
+
+                <div class="input-group">
+                    <input type="email" id="email" placeholder="Enter Email">
+                    <span class="error-message" id="emailError"></span>
+                </div>
+
+                <button id="addBtn" class="primary-btn">Add Student</button>
+
+            </div>
+
+            <table id="studentTable">
+
+        <thead>
+
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Course</th>
+                <th>Email</th>
+                <th>Action</th>
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+        </tbody>
+
+    </table>
+
+    <div class="pagination" id="pagination"></div>
+
+</div>
+
+    </div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
